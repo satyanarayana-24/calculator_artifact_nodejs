@@ -9,7 +9,17 @@
     "author": "Srivarshith Daladuli",
     "license": "MIT",
     "dependencies": {
-        "express": "^4.17.1",
+        "express": "^4.22.1",
         "path": "^0.12.7"
-    }
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/srivarshithdaladuli/Calculator-Using-NodeJS.git"
+    },
+    "keywords": [],
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/srivarshithdaladuli/Calculator-Using-NodeJS/issues"
+    },
+    "homepage": "https://github.com/srivarshithdaladuli/Calculator-Using-NodeJS#readme"
 }
